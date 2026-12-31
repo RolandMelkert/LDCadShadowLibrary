@@ -4,5 +4,9 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2015-10-08 {Roland Melkert} Initial info for 43887.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 43887.dat
 
 0 !LDCAD SNAP_CYL [gender=M] [caps=two] [secs=R 4 24] [slide=true] [pos=0 6 0] [ori=-1 0 0 0 -1 0 0 0 1]
+
+0 !LDCAD SNAP_CLP [radius=4] [length=8] [center=true] [pos=0 0 10] [ori=0 1 0 -0.1301954 0 0.9914883 0.9914883 0 0.1301954]
+0 !LDCAD SNAP_CLP [radius=4] [length=8] [center=true] [pos=0 0 -10] [ori=0 1 0 0.1301954 0 0.9914883 0.9914883 0 -0.1301954]

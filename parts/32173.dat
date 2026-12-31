@@ -4,8 +4,6 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2014-01-02 {Roland Melkert} Initial info for 32173.dat
+0 !HISTORY 2026-12-31 {256Arts} Removed what axlesphe.dat now gives
 
 0 !LDCAD SNAP_INCL [ref=connhole.dat] [ori=0 -1 0 1 0 0 0 0 1] [grid=1 2 0 20]
-
-0 !LDCAD SNAP_GEN [group=techBallJnt] [gender=M] [bounding=sph 12.7] [match=size] [placement=free] [pos=0 0 -40]
-0 !LDCAD SNAP_GEN [group=techBallJnt] [gender=M] [bounding=sph 12.7] [match=size] [placement=free] [pos=0 20 60]

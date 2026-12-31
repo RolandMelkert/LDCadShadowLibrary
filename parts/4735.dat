@@ -4,9 +4,9 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2013-12-03 {Roland Melkert} Initial info for 4735.dat
+0 !HISTORY 2026-12-31 {256Arts} Removed what clip15.dat now gives
 
 0 //Clip
-0 !LDCAD SNAP_CLP [radius=4] [length=8] [center=true] [pos=0 4 -40]
 
 0 //Arm
 0 !LDCAD SNAP_CYL [gender=M] [caps=two] [secs=R 4 22] [slide=true] [pos=0 4 -8] [ori=1 0 0 0 0 -1 0 1 0]

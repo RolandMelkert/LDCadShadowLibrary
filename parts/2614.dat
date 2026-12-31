@@ -4,7 +4,10 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2015-10-08 {Roland Melkert} Initial info for 2614.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 2614.dat
 
 0 !LDCAD SNAP_CYL [gender=M] [caps=one] [secs=R 6 4] [pos=-4 -24 -16] [ori=0 1 0 -1 0 0 0 0 1]
 0 !LDCAD SNAP_CYL [gender=M] [caps=one] [secs=R 4 43] [slide=true] [pos=0 -19 0] [ori=1 0 0 0 -1 0 0 0 -1]
 0 !LDCAD SNAP_CYL [gender=M] [caps=two] [secs=R 4 20   R 3 80] [slide=true] [pos=0 -29 0]
+
+0 !LDCAD SNAP_CLP [radius=4] [length=12] [center=true] [pos=-2 -24 -16] [ori=0 1 0 0 0 1 1 0 0]

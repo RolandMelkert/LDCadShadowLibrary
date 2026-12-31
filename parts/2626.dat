@@ -4,6 +4,12 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2015-10-05 {Roland Melkert} Initial info for 2626.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 2626.dat
 
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=S 6 20] [pos=0 24 30] [grid=C 2 C 3 60 20]
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=S 6 20] [pos=0 24 -20] [grid=C 2 C 2 20 20]
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 4 20] [slide=true] [pos=30 0 -10] [ori=-1 0 0 0 -1 0 0 0 1]
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 4 20] [slide=true] [pos=-50 0 50] [ori=-1 0 0 0 -1 0 0 0 1]
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 4 20] [slide=true] [pos=50 0 50] [ori=-1 0 0 0 -1 0 0 0 1]
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 4 20] [slide=true] [pos=-30 0 -10] [ori=-1 0 0 0 -1 0 0 0 1]

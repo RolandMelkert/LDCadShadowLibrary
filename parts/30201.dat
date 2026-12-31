@@ -4,6 +4,7 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2014-04-05 {Roland Melkert} Initial info for 30201.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 30201.dat
 
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 6 4] [pos=-60 56 30] [grid=C 6 C 3 20 20]
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 6 4] [pos=-50 56 70] [grid=C 5 1 20 0]
@@ -16,3 +17,5 @@
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=S 6 4] [pos=-10 32 150]
 
 0 !LDCAD MIRROR_INFO [counterPart=self] [oriCor=0 0 1 0 1 0 -1 0 0]
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 4] [center=true] [slide=true] [pos=-100 26 100]

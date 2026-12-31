@@ -4,5 +4,8 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2015-10-25 {Milan Vancura} Initial info for 6028.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 6028.dat
 
 0 !LDCAD SNAP_FGR [group=dragonTail] [genderOfs=M] [center=false] [seq=22] [radius=3.5] [pos=0 22 0]
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 4 13] [slide=true] [pos=14.75 27.5 58]

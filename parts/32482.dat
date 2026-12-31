@@ -4,6 +4,8 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2018-02-11 {Roland Melkert} Initial info for 32482.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 32482.dat
+0 !HISTORY 2026-12-31 {256Arts} Removed what axlesphe.dat now gives
 
-0 !LDCAD SNAP_GEN [group=techBallJnt] [gender=M] [bounding=sph 12.7] [match=size] [placement=free] [pos=0 0 -40]
-0 !LDCAD SNAP_GEN [group=techBallJnt] [gender=M] [bounding=sph 12.7] [match=size] [placement=free] [pos=0 30 82]
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 20] [center=true] [slide=true] [pos=0 -9 38] [ori=0 1 0 -1 0 0 0 0 1]
