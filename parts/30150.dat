@@ -4,9 +4,13 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2017-03-15 {Roland Melkert} Initial info for 30150.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 30150.dat
 
 0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 6 4] [pos=0 8 0] [grid=C 3 C 4 20 20]
 
 0 //TODO: Needs new orientation restriction
 0 !LDCAD SNAP_GEN [gender=M] [bounding=box 30 8 40] [pos=0 -32 0]
 0 !LDCAD SNAP_GEN [gender=F] [bounding=box 30 8 40] [pos=0 8 0]
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 4] [center=true] [slide=true] [pos=0 2 -10]
+0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 4] [center=true] [slide=true] [pos=0 2 10]

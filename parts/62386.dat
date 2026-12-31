@@ -1,0 +1,8 @@
+0 LDCad shadow info for "Constraction Foot  3 x  6 x  2.333 with Squared Ball Socket"
+
+0 Author: LDCad Shadow Library
+0 !LICENSE CC BY-SA 4.0, see LICENSE.md
+
+0 !HISTORY 2026-12-31 {256Arts} Initial info for 62386.dat
+
+0 !LDCAD SNAP_GEN [group=techBallJnt] [gender=F] [bounding=sph 12.7] [match=size] [placement=free]

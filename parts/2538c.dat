@@ -1,0 +1,10 @@
+0 LDCad shadow info for "Boat Mast  2 x  2 x 16 Top without Bottom Nubs"
+
+0 Author: LDCad Shadow Library
+0 !LICENSE CC BY-SA 4.0, see LICENSE.md
+
+0 !HISTORY 2026-12-31 {256Arts} Initial info for 2538c.dat
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 4] [center=true] [slide=true] [pos=0 -214 -20]
+0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 4] [center=true] [slide=true] [pos=0 -214 20]
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 4 24] [slide=true] [pos=0 -384 0] [ori=-1 0 0 0 -1 0 0 0 1]

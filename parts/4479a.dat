@@ -4,6 +4,9 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2017-01-14 {Roland Melkert} Initial info for 4479a.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 4479a.dat
 
 0 !LDCAD SNAP_CYL [gender=M] [caps=one] [secs=R 4 11] [slide=true] [pos=0 16 0] [ori=1 0 0 0 -1 0 0 0 -1]
 0 !LDCAD SNAP_CYL [gender=M] [caps=two] [secs=R 4 34] [slide=true] [pos=-12 8 0] [ori=0 1 0 1 0 0 0 0 -1]
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=none] [secs=R 4 12] [center=true] [slide=true] [pos=17 8 0] [ori=1 0 0 0 0 -1 0 1 0]

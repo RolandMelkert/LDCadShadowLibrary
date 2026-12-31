@@ -4,6 +4,9 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2024-06-08 {Roland Melkert} Initial info for 41890.dat
+0 !HISTORY 2026-12-31 {256Arts} Added info that was missing from 41890.dat
 
 0 !LDCAD SNAP_CLP [radius=4] [length=8] [pos=2 56 0] [ori=0 -1 0 0 0 -1 1 0 0]
 0 !LDCAD SNAP_CLP [radius=4] [length=8] [pos=-4 0 0] [ori=0 -1 0 0 0 1 -1 0 0]
+
+0 !LDCAD SNAP_CYL [gender=F] [caps=one] [secs=R 4 4.5] [slide=true] [pos=4.5 25 0] [ori=0 1 0 -1 0 0 0 0 1]

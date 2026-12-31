@@ -4,5 +4,4 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 !HISTORY 2018-01-04 {Roland Melkert} Initial info for joint8socket1.dat
-
-0 !LDCAD SNAP_GEN [gender=F] [bounding=sph 8] [placement=free]
+0 !HISTORY 2026-12-31 {256Arts} Removed what joint8socket3.dat now gives
